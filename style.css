@@ -4,7 +4,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 65vh;
+    min-height: 95vh;
     background-color: #f0f0f0;
     font-family: 'Arial', sans-serif;
 }
@@ -196,4 +196,5 @@ body {
 .works-section:hover h2::after {
     width: 100%;
     left: 0;
+
 }
