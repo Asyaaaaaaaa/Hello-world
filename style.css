@@ -4,7 +4,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 95vh;
+    min-height: 10vh;
     background-color: #f0f0f0;
     font-family: 'Arial', sans-serif;
 }
@@ -198,3 +198,4 @@ body {
     left: 0;
 
 }
+
